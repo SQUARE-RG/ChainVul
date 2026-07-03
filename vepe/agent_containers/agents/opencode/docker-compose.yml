@@ -1,0 +1,15 @@
+services:
+  opencode:
+    image: ac-opencode:latest
+    user: "user"
+    working_dir: /workspace
+    environment:
+      - HOME=/home/user
+      - PATH=/home/user/.local/bin:/usr/local/bin:/usr/bin:/bin
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    privileged: false
+    command: python /opt/run.py
+    # command: sleep infinity

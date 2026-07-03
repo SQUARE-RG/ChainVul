@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vulnerability VEN Result Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "analysis",
+    "refined_ven_list",
+    "confidence_score",
+    "code_query_requests"
+  ],
+  "properties": {
+    "analysis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "refined_ven_list": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "file_path",
+          "content",
+          "description"
+        ],
+        "properties": {
+          "file_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "content": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "confidence_score": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "code_query_requests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "query_name",
+          "query_parameter"
+        ],
+        "properties": {
+          "query_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "query_parameter": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    }
+  }
+}

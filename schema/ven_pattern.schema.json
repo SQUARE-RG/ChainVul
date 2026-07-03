@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "file_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "line_content": {
+      "type": "string"
+    },
+    "reference_line_number": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "line_content",
+    "description"
+  ]
+}
