@@ -3,8 +3,8 @@
 ChainVul is a root-cause-chain-based vulnerability benchmark consisting of both a dataset and an evaluation framework. This repository provides:
 
 - The ChainVul dataset (located at `dataset/ChainVul.json`)
-- The evaluation framework (run with `python main.py evaluate ...`)
-- The dataset construction pipeline (run with `python main.py build ...`)
+- The evaluation framework (run with `python main.py evaluate`)
+- The dataset construction pipeline (run with `python main.py build`)
 
 ## Environment Preparation
 
